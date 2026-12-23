@@ -65,7 +65,7 @@ struct treeNode{
     bool isLeaf = false;
     size_t freq; // frequency weight (for building the tree)
     std::byte ogNumber; // only needed for leaves, internal nodes don't have an original byte
-    uint32_t id;
+    uint32_t nodeID; 
     treeNode* left = nullptr;
     treeNode* right = nullptr;
 
@@ -152,7 +152,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 
 void nodeIDsetter(treeNode* currentNode,uint32_t nodeID){
 
-    currentNode -> 
+    currentNode->nodeID = nodeID 
 
     /*
     I just realized I'm an idiot
