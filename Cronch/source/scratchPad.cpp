@@ -66,6 +66,7 @@ struct treeNode{
     size_t freq; // frequency weight (for building the tree)
     std::byte ogNumber; // only needed for leaves, internal nodes don't have an original byte
     uint32_t nodeID = 0; 
+    uint8_t nodeDepth = 0;
     treeNode* left = nullptr;
     treeNode* right = nullptr;
 
