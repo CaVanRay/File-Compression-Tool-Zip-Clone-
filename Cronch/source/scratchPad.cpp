@@ -161,7 +161,13 @@ void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, bool firstNode){
     Recursive function that passes on the current nodes ID appended with
     either a 1 or 0 depending on if it's left or right
     */
-    
+
+    if(currentNode->left != nullptr){
+        
+    }
+    if(currentNode->right != nullptr){
+        
+    }
   
 }
 
