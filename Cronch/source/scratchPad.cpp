@@ -164,10 +164,10 @@ void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, uint8_t nodeDepth ,bool
     */
 
     if(currentNode->left != nullptr){
-        nodeIDsetter(currentNode->left, nodeID << 1,false);
+        nodeIDsetter(currentNode->left, nodeID << 1, ,false);
     }
     if(currentNode->right != nullptr){
-        nodeIDsetter(currentNode->right, (nodeID << 1) | 1 ,false);
+        nodeIDsetter(currentNode->right, (nodeID << 1) | 1 , ,false);
     }
   
 }
