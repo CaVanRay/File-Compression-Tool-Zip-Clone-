@@ -152,8 +152,8 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 
 void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, bool firstNode){
 
-    
-    currentNode->nodeID = nodeID 
+    if(!firstNode)
+    currentNode->nodeID = nodeID;
 
     /*
     I just realized I'm an idiot
