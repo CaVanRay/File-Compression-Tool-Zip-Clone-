@@ -155,6 +155,7 @@ void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, uint8_t nodeDepth ,bool
 
     if(!firstNode)
     currentNode->nodeID = nodeID;
+    currentNode->nodeDepth = nodeDepth;
 
     /*
     I just realized I'm an idiot
