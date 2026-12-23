@@ -149,7 +149,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 // input: starts from the combined total node 
 // output: ID numbers for all bytes in tree
 
-void nodeIDsetter(uint32_t){
+void nodeIDsetter(uint32_t nodeID){
 
     treeNode* current = baseNode;
 
