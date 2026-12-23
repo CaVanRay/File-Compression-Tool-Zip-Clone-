@@ -153,6 +153,10 @@ std::vector<uint32_t> nodeIDsetter(treeNode& baseNode){
 
     treeNode* current = baseNode;
 
+    /*
+    I just realized I'm an idiot
+    */
+    
     // THIS WONT WORK
     while((current->left != nullptr) && (current->right != nullptr)){
 
