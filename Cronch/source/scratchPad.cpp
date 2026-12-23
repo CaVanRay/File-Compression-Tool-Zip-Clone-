@@ -155,14 +155,8 @@ void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, uint8_t nodeDepth ,bool
 
     if(!firstNode)
     currentNode->nodeID = nodeID;
+    
     currentNode->nodeDepth = nodeDepth;
-
-    /*
-    I just realized I'm an idiot
-
-    Recursive function that passes on the current nodes ID appended with
-    either a 1 or 0 depending on if it's left or right
-    */
 
     if(currentNode->left != nullptr){
         nodeIDsetter(currentNode->left, nodeID << 1,(nodeDepth + 1) ,false);
