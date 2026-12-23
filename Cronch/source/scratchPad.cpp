@@ -156,7 +156,8 @@ std::vector<uint32_t> nodeIDsetter(treeNode& baseNode){
     /*
     I just realized I'm an idiot
 
-    Recursive function that passes on the current nodes ID
+    Recursive function that passes on the current nodes ID appended with
+    either a 1 or 0 depending on if it's left or right
     */
     
     // THIS WONT WORK
