@@ -150,8 +150,9 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 // input: starts from the combined total node 
 // output: ID numbers for all bytes in tree
 
-void nodeIDsetter(treeNode* currentNode,uint32_t nodeID){
+void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, bool firstNode){
 
+    
     currentNode->nodeID = nodeID 
 
     /*
@@ -161,12 +162,6 @@ void nodeIDsetter(treeNode* currentNode,uint32_t nodeID){
     either a 1 or 0 depending on if it's left or right
     */
     
-    // THIS WONT WORK
-    while((current->left != nullptr) && (current->right != nullptr)){
-
-        // BUT IT'S BETTER THAN WRITING NOTHING
-        
-    }
   
 }
 
