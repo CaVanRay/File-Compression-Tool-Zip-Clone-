@@ -193,7 +193,7 @@ void createFile(std::string& fileName){
 // input: frequency map & file name for compressed data
 // output: changes saved in file, void output
 
-void writeHeader(std::array<int>& fMap, std::string& fileName){
+void writeHeader(const std::vector<std::byte>& fileInBytes, std::string& fileName){
   
 }
 
