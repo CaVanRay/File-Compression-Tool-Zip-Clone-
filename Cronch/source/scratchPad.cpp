@@ -207,7 +207,7 @@ void writeHeader(std::array<int>& fMap, std::string& fileName){
 // input: original binary vector list & file name for compressed data
 // output: changes saved in file, void output
 
-void writeBodyAsIDs(std::vector<byte>& originalData, std::string& fileName){
+void writeBodyAsIDs(std::vector<std::byte>& originalData, std::string& fileName){
   
 }
 
