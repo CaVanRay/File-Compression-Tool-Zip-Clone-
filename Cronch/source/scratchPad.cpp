@@ -81,6 +81,7 @@ struct treeNode{
 
     // Prevent accidental copying
     treeNode(const treeNode&) = delete;
+    treeNode& operator=(const treeNode&) = delete;
 
     // Recursive deconstructor - will call on root and then it spreads down the legs
     ~treeNode(){
