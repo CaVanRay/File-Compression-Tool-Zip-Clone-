@@ -182,7 +182,8 @@ void createFile(const std::string& fileName){
         fileName,
         std::ios::binary | std::ios::out | std::ios::trunc
     );
-  
+
+    if(!file)
 }
 
 /***************************************************************************
