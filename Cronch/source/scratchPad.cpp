@@ -80,6 +80,7 @@ struct treeNode{
     treeNode(treeNode* leftChild, treeNode* rightChild) : isLeaf(false), freq(leftChild->freq + rightChild->freq), ogNumber(0), left(leftChild), right(rightChild){}
 
     // Prevent accidental copying
+    treeNode(const treeNode&) = delete;
 
     // Recursive deconstructor - will call on root and then it spreads down the legs
     ~treeNode(){
