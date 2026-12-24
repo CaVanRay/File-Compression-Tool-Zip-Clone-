@@ -151,7 +151,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
             throw;
         }
 
-        nodeList.push();
+        nodeList.push(parent);
         
     }
     
