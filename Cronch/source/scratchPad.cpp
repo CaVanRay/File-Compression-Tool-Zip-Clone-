@@ -198,7 +198,7 @@ void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, uint8_t nodeDepth ,bool
 // input: frequency map & file name for compressed data
 // output: changes saved in file, void output
 
-void writeHeader(const std::vector<std::byte>& fileInBytes, std::string& fileName){
+void writeHeader(const std::vector<std::byte>& fileInBytes, std::ofstream& compressedFile){
   
 }
 
