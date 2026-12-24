@@ -186,7 +186,7 @@ void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, uint8_t nodeDepth ,bool
     if(!file)
         throw std::runtime_error("Unable to create output file");
 
-            
+    return file;
 }
 
 /***************************************************************************
