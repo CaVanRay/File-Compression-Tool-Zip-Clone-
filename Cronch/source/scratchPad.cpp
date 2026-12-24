@@ -229,16 +229,3 @@ void writeBodyAsIDs(const std::vector<std::byte>& originalData, std::ofstream& c
 void fillInFile(std::ofstream& compressedFile){
   
 }
-
-/***************************************************************************
-*
-*      Possibly need to attach a footer, not sure
-*      
-***************************************************************************/
-
-// input: file name for compressed data
-// output: void output, just adding footer
-
-void writeFooter(std::string& fileName){
-  
-}
