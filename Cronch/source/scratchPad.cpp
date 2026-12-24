@@ -180,8 +180,8 @@ void createFile(const std::string& fileName){
 
     std::ofstream file(
         fileName,
-        std::ios::binary | std::ios::out |
-    )
+        std::ios::binary | std::ios::out | std::ios::trunc
+    );
   
 }
 
