@@ -179,8 +179,8 @@ void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, uint8_t nodeDepth ,bool
 void createFile(const std::string& fileName){
 
     std::ofstream file(
-
-    
+        fileName,
+        std::ios::binary
     )
   
 }
