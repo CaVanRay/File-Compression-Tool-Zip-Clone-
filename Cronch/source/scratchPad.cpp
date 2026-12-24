@@ -212,7 +212,7 @@ void writeHeader(const std::vector<std::byte>& fileInBytes, std::ofstream& compr
 // input: original binary vector list & file name for compressed data
 // output: changes saved in file, void output
 
-void writeBodyAsIDs(std::vector<std::byte>& originalData, std::string& fileName){
+void writeBodyAsIDs(std::vector<std::byte>& originalData, std::ofstream& compressedFile){
   
 }
 
