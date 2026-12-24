@@ -184,7 +184,7 @@ void createFile(const std::string& fileName){
     );
 
     if(!file)
-        throw std::runtime_error
+        throw std::runtime_error("Unable to create output file");
 
             
 }
