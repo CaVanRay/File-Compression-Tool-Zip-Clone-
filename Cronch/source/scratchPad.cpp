@@ -176,7 +176,7 @@ void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, uint8_t nodeDepth ,bool
 // input: file name to save as
 // output: not required
 
-void createFile(std::string& fileName){
+void createFile(const std::string& fileName){
   
 }
 
