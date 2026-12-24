@@ -216,4 +216,5 @@ void writeBodyAsIDs(const std::vector<std::byte>& originalData, std::ofstream& c
   
 }
 
-
+// fillInFile() & writeFooter won't be needed, it can be a part of writeBodyAsIDs()
+// removing both for now
