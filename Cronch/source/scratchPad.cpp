@@ -144,7 +144,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
         treeNode* parent = nullptr;
 
         try{
-            parent = new
+            parent = new treeNode(leftChild, rightChild);
         }catch{
             
         }
