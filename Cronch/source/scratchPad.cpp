@@ -184,6 +184,9 @@ void createFile(const std::string& fileName){
     );
 
     if(!file)
+        throw
+
+            
 }
 
 /***************************************************************************
