@@ -150,7 +150,8 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
             delete rightChild;
             throw;
         }
-        
+
+        nodeList.push();
         
     }
     
