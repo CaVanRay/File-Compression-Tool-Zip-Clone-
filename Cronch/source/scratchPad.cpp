@@ -142,7 +142,10 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
         nodeList.pop();
 
         treeNode* parent = nullptr;
-        
+
+        try{
+            
+        }
         
         
     }
