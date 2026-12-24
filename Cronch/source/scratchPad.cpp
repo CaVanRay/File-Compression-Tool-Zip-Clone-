@@ -216,16 +216,4 @@ void writeBodyAsIDs(const std::vector<std::byte>& originalData, std::ofstream& c
   
 }
 
-/***************************************************************************
-*
-*      fill in end with 0's until number of digits is a multiplication of
-*      8
-*      
-***************************************************************************/
 
-// input: file name for compressed data
-// output: void output, just checking file size and filling in with 0's
-
-void fillInFile(std::ofstream& compressedFile){
-  
-}
