@@ -147,6 +147,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
             parent = new treeNode(leftChild, rightChild);
         }catch (...) {
             delete leftChild;
+            delete rightChild;
         }
         
         
