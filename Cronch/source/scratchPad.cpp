@@ -226,7 +226,7 @@ void writeBodyAsIDs(std::vector<std::byte>& originalData, std::ofstream& compres
 // input: file name for compressed data
 // output: void output, just checking file size and filling in with 0's
 
-void fillInFile(std::string& fileName){
+void fillInFile(std::ofstream& compressedFile){
   
 }
 
