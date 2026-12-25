@@ -10,55 +10,59 @@ all of the structs and classes for building a Huffman tree
 
 #include "cronchHeaders.h"
 
-struct HuffmanNode {
+/***************************************************************************
+*
+*      Structure for each node on the huffman tree
+*      
+***************************************************************************/
 
-    uint32_t freq; // 4 Bytes (32 bits)
-    uint8_t symbol; // 1 Byte (8 bits)
-    bool is_leaf;
-    std::unique_ptr<HuffmanNode> left;
-    std::unique_ptr<HuffmanNode> right;
+// input: a byte from vector list and a matching int from array
+// output: structure that tracks original byte, eventual ID, connections to 
+//         other nodes
 
-    HuffmanNode(uint32_t f, uint8_t s) : freq(f), symbol(s), is_leaf(true) {}
-    HuffmanNode(uint32_t f, std::unique_ptr<HuffmanNode> l, std::unique_ptr<HuffmanNode> r) : freq(f), symbol(0), is_leaf(false), left(std::move(l)), right(std::move(r)) {}
+struct treeNode{
 
-};
+    bool isLeaf = false;
+    size_t freq; // frequency weight (for building the tree)
+    std::byte ogNumber; // only needed for leaves, internal nodes don't have an original byte
+    // replacing with a table
+    uint32_t nodeID = 0; 
+    // uint8_t nodeDepth = 0;
+    treeNode* left = nullptr;
+    treeNode* right = nullptr;
 
-// Min-heap: compare by frequency (smaller = higher priority)
-struct Compare {
-    bool operator()(const std::unique_ptr<HuffmanNode>& a, const std::unique_ptr<HuffmanNode>& b) const {
-        return a->freq > b->freq; // note: GREATER than -> min-heap
+    // Default constructor
+    treeNode() : isLeaf(false), ogNumber(0), freq(0), left(nullptr), right(nullptr) {}
+
+    // Leaf node constructor
+    treeNode(std::byte oG, size_t oGFreq) : isLeaf(true), freq(oGFreq), ogNumber(oG), left(nullptr), right(nullptr) {}
+
+    // Internal node constructor
+    treeNode(treeNode* leftChild, treeNode* rightChild) : isLeaf(false), freq(leftChild->freq + rightChild->freq), ogNumber(0), left(leftChild), right(rightChild){}
+
+    // Prevent accidental copying
+    treeNode(const treeNode&) = delete;
+    treeNode& operator=(const treeNode&) = delete;
+
+    // Recursive destructor - will call on root and then it spreads down the legs
+    ~treeNode(){
+        delete left;
+        delete right;
     }
 };
 
-std::unique_ptr<HuffmanNode> build_huffman_tree(const uint32_t freq[256]){
-    using PQ = std::priority_queue<
-        std::unique_ptr<HuffmanNode>, 
-        std::vector<std::unique_ptr<HuffmanNode>>, 
-        compare
-    >;
+/***************************************************************************
+*
+*      Comparator for priority queue
+*      
+***************************************************************************/
 
-PQ pq;
+// input: pointers to two nodes in the huffman tree
+// output: true or false whether the first pointer frequency is smaller
 
-// Push leaves with non-zero frequency
-for (int i = 0; i < 256; ++i){
-    if (freq[i] > 0) {
-        pq.push(std::make_unique<HuffmanNode>(freq[i], static_cast<uint8_t>)));
+struct compareFreq{
+
+    bool operator()(treeNode* a, treeNode* b) const{ 
+        return a->freq > b->freq;
     }
-}
-
-// Handle edge case: file with only one distinct byte
-if (pq.size() == 1) {
-    auto leaf = std::move(pq.top()); pq.pop();
-    return std::make_unique<HuffmanNode>(leaf->freq, std::move(leaf), nullptr);
-}
-
-// Merge until one node remains
-while (pq.size() > 1) {
-    auto lo = std::move(pq.top()); pq.pop();
-    auto hi = std::move(pq.top()); pq.pop();
-    pq.push(std::make_unique<HuffmanNode>(lo->freq + hi->freq, std::move(lo), std::move(hi)));
-}
-
-return std::move(pq.top());
-
-}
+};
