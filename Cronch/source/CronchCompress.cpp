@@ -1,10 +1,10 @@
 /*******************************************************************
-Title: CronchCompile
+Title: CronchCompress
 Author: Cavan Ray Theiss
 Date: 09/22/2026
 Description/Purpose:
 
-Main file for compiling sequence/functions
+in serious need or re-writing
 
 *******************************************************************/
 
