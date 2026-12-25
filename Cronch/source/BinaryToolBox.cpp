@@ -49,10 +49,12 @@ std::vector<std::byte> fileReader(const std::string& fileToOpen){
 
 std::array<size_t, 256> frequencyMappin(const std::vector<std::byte>& fileInBytes){
     
-    std::memset(freq, 0, sizeof(uint32_t) * 256);
-    for (uint8_t byte : data){
-        ++freq[byte];
-    }
+    std::array<size_t, 256> freq{}; // zero-initialized
+    for (auto smolByte : fileInBytes)
+        ++freq[std::to_integer<size_t>(smolByte)];
+    return freq;
+    
 }
+
 
 //**********************************************************************************************************************
