@@ -10,33 +10,32 @@ Functions for getting the binary code and frequency maps of files to compress/de
 
 #include "cronchHeaders.h"
 
-//**********************************************************************************************************************
-// Reads the file as Binary into a vector of digits
-//**********************************************************************************************************************
+/***************************************************************************
+*
+*      Open file in binary mode
+*      
+***************************************************************************/
 
-std::vector<uint8_t> readFileAsBinary(const std::string& filename){
-    
-    // Open file in binary mode
-    std::ifstream file(filename, std::ios::binary | std::ios::ate);
-    
-    // Check if file failed to opened
-    if (!file.is_open()){
-        throw std::runtime_error("Failed to open file: " + filename);
-    }
+// input: file name
+// output: Vector of bytes
 
-    // Get file size
-    std::streamsize size + file.tellg();
+std::vector<std::byte> fileReader(const std::string& fileToOpen){
+    
+    std::ifstream file(fileToOpen, std::ios::binary | std::ios::ate);
+    if(!file) throw std::runtime_error("Cannot open file");
+
+    auto size = file.tellg();
+    if (size < 0) throw std::runtime_error("Cannot determine file size");
     file.seekg(0, std::ios::beg);
 
-    // Resize vector to fit file content
-    std::vector<uint8_t> buffer(static_cast<size_t>(size));
-
-    // Read entire file into buffer
-    if (file.read(reinterpret_cast<char*>(buffer.data()), size){
-        return buffer;
-    } else {
-        throw std::runtime_error("Failed to read file: " + filename);
-    }
+    std::vector<std::byte> fileInBytes(static_cast<size_t>(size));
+    file.read(
+                reinterpret_cast<char*>(fileInBytes.data()), 
+                static_cast<std::streamsize>(size)
+        );
+    fileInBytes.resize(file.gcount()); // in case of short read
+    
+    return fileInBytes;
 }
 
 //**********************************************************************************************************************
