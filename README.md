@@ -31,3 +31,4 @@ The current implementation work includes:
  - [x] ~~Store file contents as a collection of bytes~~.
  - [x] ~~Count the frequency of each possible byte value~~.
  - [x] ~~Build a Huffman tree using a priority queue~~.
+ - [ ] Generate Huffman codes by traversing the tree.
