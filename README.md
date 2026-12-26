@@ -7,3 +7,6 @@ Cronch is a personal software development project focused on learning and implem
 Rather than relying on an existing compression library, Cronch is being developed from the ground up to explore the underlying algorithms, data structures, and file-handling techniques involved in compression.
 
 **Project status**: Work in progress. The current development focus is implementing Huffman coding and building the foundation for a working compression and decompression system.
+
+### Goals
+
