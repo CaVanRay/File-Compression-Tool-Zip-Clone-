@@ -32,3 +32,4 @@ The current implementation work includes:
  - [x] ~~Count the frequency of each possible byte value~~.
  - [x] ~~Build a Huffman tree using a priority queue~~.
  - [ ] Generate Huffman codes by traversing the tree.
+ - [ ] Serialize the required information into a file header.
