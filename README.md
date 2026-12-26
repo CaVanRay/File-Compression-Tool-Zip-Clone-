@@ -25,3 +25,4 @@ The initial compression algorithm is Huffman coding, a lossless compression algo
 
 Frequently occurring bytes receive shorter codes, while less common bytes receive longer codes. This can reduce the total number of bits required to represent a file.
 
+The current implementation work includes:
