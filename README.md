@@ -16,3 +16,5 @@ Rather than relying on an existing compression library, Cronch is being develope
 - Preserve original file contents during compression and decompression.
 - Build an understanding of data structures, bit manipulation, and file serialization.
 - Eventually expand beyond a basic Huffman implementation.
+
+### Current Development
