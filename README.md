@@ -29,3 +29,4 @@ The current implementation work includes:
 
  - [x] ~~Read files in binary mode~~.
  - [x] ~~Store file contents as a collection of bytes~~.
+ - [x] ~~Count the frequency of each possible byte value~~.
