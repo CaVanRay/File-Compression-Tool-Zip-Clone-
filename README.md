@@ -10,3 +10,4 @@ Rather than relying on an existing compression library, Cronch is being develope
 
 ### Goals
 
+- Develop a functional lossless file compression tool.
