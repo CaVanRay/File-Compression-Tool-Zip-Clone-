@@ -1,3 +1,5 @@
 # Cronch
 
 ### A from-scratch file compression tool written in C++.
+
+Cronch is a personal software development project focused on learning and implementing file compression algorithms. The goal is to build a tool capable of reducing file sizes while preserving the original data, with the ability to decompress files back to their original state.
