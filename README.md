@@ -12,3 +12,4 @@ Rather than relying on an existing compression library, Cronch is being develope
 
 - Develop a functional lossless file compression tool.
 - Implement compression algorithms from scratch.
+- Support binary file input and output.
