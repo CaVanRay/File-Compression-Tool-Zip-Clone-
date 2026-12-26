@@ -18,3 +18,5 @@ Rather than relying on an existing compression library, Cronch is being develope
 - Eventually expand beyond a basic Huffman implementation.
 
 ### Current Development
+
+## Huffman Coding
