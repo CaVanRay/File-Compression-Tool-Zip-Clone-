@@ -27,4 +27,4 @@ Frequently occurring bytes receive shorter codes, while less common bytes receiv
 
 The current implementation work includes:
 
-[ x ] ~~Read files in binary mode~~.
+ - [x] ~~Read files in binary mode~~.
