@@ -22,3 +22,6 @@ Rather than relying on an existing compression library, Cronch is being develope
 ### Huffman Coding
 
 The initial compression algorithm is Huffman coding, a lossless compression algorithm that assigns variable-length bit sequences to individual byte values based on how frequently they occur.
+
+Frequently occurring bytes receive shorter codes, while less common bytes receive longer codes. This can reduce the total number of bits required to represent a file.
+
