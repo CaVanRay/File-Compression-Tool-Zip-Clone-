@@ -14,3 +14,4 @@ Rather than relying on an existing compression library, Cronch is being develope
 - Implement compression algorithms from scratch.
 - Support binary file input and output.
 - Preserve original file contents during compression and decompression.
+- Build an understanding of data structures, bit manipulation, and file serialization.
