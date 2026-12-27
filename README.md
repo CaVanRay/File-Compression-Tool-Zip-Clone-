@@ -42,3 +42,4 @@ The current implementation work includes:
 
 ### Planned Development
 
+1. Complete Huffman Compression
