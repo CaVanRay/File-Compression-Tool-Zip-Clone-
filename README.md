@@ -37,3 +37,5 @@ The current implementation work includes:
  - [ ] Handle bit padding and final output.
  - [ ] Implement decompression.
  - [ ] Verify decompressed files against their originals.
+
+Checklist reflects development progress and may change as the implementation evolves.
