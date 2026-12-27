@@ -33,3 +33,4 @@ The current implementation work includes:
  - [x] ~~Build a Huffman tree using a priority queue~~.
  - [ ] Generate Huffman codes by traversing the tree.
  - [ ] Serialize the required information into a file header.
+ - [ ] 
