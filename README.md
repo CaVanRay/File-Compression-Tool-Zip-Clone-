@@ -39,3 +39,6 @@ The current implementation work includes:
  - [ ] Verify decompressed files against their originals.
 
 *Checklist reflects development progress and may change as the implementation evolves.*
+
+### Planned Development
+
