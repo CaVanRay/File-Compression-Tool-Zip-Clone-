@@ -34,3 +34,4 @@ The current implementation work includes:
  - [ ] Generate Huffman codes by traversing the tree.
  - [ ] Serialize the required information into a file header.
  - [ ] Encode the original data into a compressed bitstream.
+ - [ ] 
