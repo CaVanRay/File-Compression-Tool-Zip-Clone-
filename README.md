@@ -47,3 +47,5 @@ The current implementation work includes:
 Finish the initial compression pipeline, including code generation, bit-level writing, and header serialization.
 
 ### 2. Implement Decompression
+
+Build the corresponding decompression process. The program should be able to reconstruct the original file using the information stored in the compressed file.
