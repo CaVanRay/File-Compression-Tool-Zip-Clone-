@@ -45,3 +45,5 @@ The current implementation work includes:
 ### 1. Complete Huffman Compression
 
 Finish the initial compression pipeline, including code generation, bit-level writing, and header serialization.
+
+### 2. Implement Decompression
