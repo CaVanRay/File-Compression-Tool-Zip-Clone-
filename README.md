@@ -53,3 +53,5 @@ Build the corresponding decompression process. The program should be able to rec
 ### 3. Testing and Validation
 
 Test the compressor and decompressor with different types of files, including:
+
+ - 
