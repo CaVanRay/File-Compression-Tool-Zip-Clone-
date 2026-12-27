@@ -54,4 +54,4 @@ Build the corresponding decompression process. The program should be able to rec
 
 Test the compressor and decompressor with different types of files, including:
 
- - 
+ - Empty Files
