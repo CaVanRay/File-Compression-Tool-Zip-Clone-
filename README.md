@@ -38,4 +38,4 @@ The current implementation work includes:
  - [ ] Implement decompression.
  - [ ] Verify decompressed files against their originals.
 
-Checklist reflects development progress and may change as the implementation evolves.
+*Checklist reflects development progress and may change as the implementation evolves.*
