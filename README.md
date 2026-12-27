@@ -50,4 +50,4 @@ Finish the initial compression pipeline, including code generation, bit-level wr
 
 Build the corresponding decompression process. The program should be able to reconstruct the original file using the information stored in the compressed file.
 
-3. Testing and Validation
+### 3. Testing and Validation
