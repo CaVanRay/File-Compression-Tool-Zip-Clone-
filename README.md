@@ -35,3 +35,4 @@ The current implementation work includes:
  - [ ] Serialize the required information into a file header.
  - [ ] Encode the original data into a compressed bitstream.
  - [ ] Handle bit padding and final output.
+ - [ ] 
