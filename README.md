@@ -45,6 +45,7 @@ The current implementation work includes:
 ### Graphical User Interface (GUI)
 
 Planned interface functionality includes:
+- Selecting files to compress or decompress.
 
 ### Planned Development
 
