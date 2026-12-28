@@ -66,3 +66,5 @@ The primary correctness test will be comparing the original file against its dec
 ### 4. Explore Additional Compression Algorithms
 
 Once the Huffman implementation is functional, explore additional algorithms and techniques.
+
+Potential future directions include:
