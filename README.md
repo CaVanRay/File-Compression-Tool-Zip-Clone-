@@ -58,4 +58,4 @@ Test the compressor and decompressor with different types of files, including:
 - Small text files.
 - Large text files.
 - Binary files.
-- 
+- Files containing repeated data.
