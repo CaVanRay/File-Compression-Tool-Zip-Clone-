@@ -64,3 +64,5 @@ Test the compressor and decompressor with different types of files, including:
 The primary correctness test will be comparing the original file against its decompressed output.
 
 ### 4. Explore Additional Compression Algorithms
+
+Once the Huffman implementation is functional, explore additional algorithms and techniques.
