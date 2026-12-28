@@ -44,6 +44,8 @@ The current implementation work includes:
 
 ### Graphical User Interface (GUI)
 
+A graphical interface is currently being developed using Qt. The goal is to provide a user-friendly way to interact with Cronch without requiring command-line input.
+
 Planned interface functionality includes:
 - Selecting files to compress or decompress.
 - Choosing output locations.
