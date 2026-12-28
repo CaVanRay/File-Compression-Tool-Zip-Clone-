@@ -104,6 +104,8 @@ The project currently explores and applies:
 - Object-oriented programming.
 - Bit manipulation and binary data representation.
 - File serialization.
+
+### Screenshots
   
 ### Project Structure
 
