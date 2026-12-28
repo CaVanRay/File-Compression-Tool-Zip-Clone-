@@ -50,6 +50,8 @@ Planned interface functionality includes:
 - Displaying compression progress and results.
 - Providing feedback when operations succeed or fail.
 
+The GUI is being developed alongside the compression engine, with the intention of keeping the interface separate from the underlying compression logic.
+
 ### Planned Development
 
 ### 1. Complete Huffman Compression
