@@ -84,3 +84,4 @@ The project currently explores and applies:
 - STL containers, including std::vector and std::array.
 - Priority queues and custom comparison logic.
 - Trees and recursive traversal.
+- Pointers and dynamic memory management.
