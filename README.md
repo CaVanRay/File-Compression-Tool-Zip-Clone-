@@ -69,4 +69,4 @@ Once the Huffman implementation is functional, explore additional algorithms and
 
 Potential future directions include:
 
-- 
+- LZ77: A dictionary-based compression technique that identifies repeated sequences of data.
