@@ -74,6 +74,6 @@ Potential future directions include:
 
 These are longer-term goals, not features currently supported by Cronch.
 
-line\
+<br>
 
 ### Technologies and Concepts
