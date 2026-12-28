@@ -19,6 +19,8 @@ Rather than relying on an existing compression library, Cronch is being develope
 
 ### Current Development
 
+A graphical interface is currently being developed using Qt. The goal is to provide a user-friendly way to interact with Cronch without requiring command-line input.
+
 ### Huffman Coding
 
 The initial compression algorithm is Huffman coding, a lossless compression algorithm that assigns variable-length bit sequences to individual byte values based on how frequently they occur.
