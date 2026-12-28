@@ -40,6 +40,8 @@ The current implementation work includes:
 
 *Checklist reflects development progress and may change as the implementation evolves.*
 
+### Graphical User Interface (GUI)
+
 ### Planned Development
 
 ### 1. Complete Huffman Compression
