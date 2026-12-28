@@ -44,6 +44,8 @@ The current implementation work includes:
 
 ### Graphical User Interface (GUI)
 
+Planned interface functionality includes:
+
 ### Planned Development
 
 ### 1. Complete Huffman Compression
