@@ -73,3 +73,7 @@ Potential future directions include:
 - **Deflate:** A compression algorithm that combines LZ77 with Huffman coding.
 
 These are longer-term goals, not features currently supported by Cronch.
+
+  
+
+### Technologies and Concepts
