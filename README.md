@@ -96,3 +96,5 @@ The source code is maintained in the Cronch/ directory of this repository.
 The project structure will continue to evolve as the implementation grows and responsibilities are separated into their own files.
 
 ### Project Notes
+
+Cronch is primarily a learning project, but the intention is to develop it into a functional standalone compression utility.
