@@ -68,3 +68,5 @@ The primary correctness test will be comparing the original file against its dec
 Once the Huffman implementation is functional, explore additional algorithms and techniques.
 
 Potential future directions include:
+
+- 
