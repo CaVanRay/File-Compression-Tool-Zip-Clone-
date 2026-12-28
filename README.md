@@ -62,3 +62,5 @@ Test the compressor and decompressor with different types of files, including:
 - Files containing a wide variety of byte values.
 
 The primary correctness test will be comparing the original file against its decompressed output.
+
+### 4. Explore Additional Compression Algorithms
