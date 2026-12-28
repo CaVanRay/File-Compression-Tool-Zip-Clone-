@@ -47,6 +47,7 @@ The current implementation work includes:
 Planned interface functionality includes:
 - Selecting files to compress or decompress.
 - Choosing output locations.
+- Displaying compression progress and results.
 
 ### Planned Development
 
