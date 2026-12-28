@@ -85,3 +85,4 @@ The project currently explores and applies:
 - Priority queues and custom comparison logic.
 - Trees and recursive traversal.
 - Pointers and dynamic memory management.
+- Object-oriented programming.
