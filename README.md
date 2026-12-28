@@ -98,3 +98,5 @@ The project structure will continue to evolve as the implementation grows and re
 ### Project Notes
 
 Cronch is primarily a learning project, but the intention is to develop it into a functional standalone compression utility.
+
+The emphasis is on understanding how the underlying systems work, writing the implementations directly, and building something that can be tested against real files.
