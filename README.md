@@ -83,3 +83,4 @@ The project currently explores and applies:
 - Binary file handling with std::ifstream and std::ofstream.
 - STL containers, including std::vector and std::array.
 - Priority queues and custom comparison logic.
+- Trees and recursive traversal.
