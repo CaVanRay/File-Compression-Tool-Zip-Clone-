@@ -72,7 +72,7 @@ Potential future directions include:
 - **LZ77:** A dictionary-based compression technique that identifies repeated sequences of data.
 - **Deflate:** A compression algorithm that combines LZ77 with Huffman coding.
 
-These are longer-term goals, not features currently supported by Cronch.\
+These are longer-term goals, not features currently supported by Cronch.  \  
 
 <br>
 
