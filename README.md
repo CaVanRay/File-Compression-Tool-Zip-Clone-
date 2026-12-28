@@ -48,6 +48,7 @@ Planned interface functionality includes:
 - Selecting files to compress or decompress.
 - Choosing output locations.
 - Displaying compression progress and results.
+- Providing feedback when operations succeed or fail.
 
 ### Planned Development
 
