@@ -92,3 +92,5 @@ The project currently explores and applies:
 ### Project Structure
 
 The source code is maintained in the Cronch/ directory of this repository.
+
+The project structure will continue to evolve as the implementation grows and responsibilities are separated into their own files.
