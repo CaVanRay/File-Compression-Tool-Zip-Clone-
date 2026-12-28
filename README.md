@@ -108,6 +108,7 @@ The project currently explores and applies:
 ### Screenshots
 
 <img width="581" height="379" alt="CronchWindow" src="https://github.com/user-attachments/assets/e7d0f773-8233-4f7d-8253-cd0a5ed59469" />
+
 *Just a representative of how it will look, not connected to the backend*
 
 ### Project Structure
