@@ -106,7 +106,9 @@ The project currently explores and applies:
 - File serialization.
 
 ### Screenshots
-  
+
+<img width="581" height="379" alt="CronchWindow" src="https://github.com/user-attachments/assets/e7d0f773-8233-4f7d-8253-cd0a5ed59469" />
+
 ### Project Structure
 
 The source code is maintained in the Cronch/ directory of this repository.
