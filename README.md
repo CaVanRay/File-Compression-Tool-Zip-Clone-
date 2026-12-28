@@ -87,3 +87,5 @@ The project currently explores and applies:
 - Pointers and dynamic memory management.
 - Object-oriented programming.
 - Bit manipulation and binary data representation.
+- File serialization.
+  
