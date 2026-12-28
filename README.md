@@ -60,3 +60,5 @@ Test the compressor and decompressor with different types of files, including:
 - Binary files.
 - Files containing repeated data.
 - Files containing a wide variety of byte values.
+
+The primary correctness test will be comparing the original file against its decompressed output.
