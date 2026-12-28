@@ -89,3 +89,4 @@ The project currently explores and applies:
 - Bit manipulation and binary data representation.
 - File serialization.
   
+### Project Structure
