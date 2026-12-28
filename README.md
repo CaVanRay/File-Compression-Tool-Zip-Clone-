@@ -90,3 +90,5 @@ The project currently explores and applies:
 - File serialization.
   
 ### Project Structure
+
+The source code is maintained in the Cronch/ directory of this repository.
