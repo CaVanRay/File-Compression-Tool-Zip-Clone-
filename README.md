@@ -86,3 +86,4 @@ The project currently explores and applies:
 - Trees and recursive traversal.
 - Pointers and dynamic memory management.
 - Object-oriented programming.
+- Bit manipulation and binary data representation.
