@@ -175,7 +175,12 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 /*
 NOTE for function call:
 
-    both currentCode & codeTable will need to be initialized right before use
+both currentCode & codeTable will need to be initialized right before use
+
+std::array<std::vector<bool>, 256> codeTable;
+std::vector<bool> currentCode;
+
+buildCodeTable(root, currentCode, codeTable);
 
 */
 
