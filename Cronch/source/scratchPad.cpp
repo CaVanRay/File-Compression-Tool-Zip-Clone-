@@ -180,7 +180,6 @@ void nodeIDsetter(treeNode* currentNode ,uint32_t nodeID ,bool firstNode ){
     }
     if(currentNode->right != nullptr){
         nodeIDsetter(currentNode->right, (nodeID << 1) | 1 ,(nodeDepth + 1) ,false);
-    }
 
 /***************************************************************************
 *
