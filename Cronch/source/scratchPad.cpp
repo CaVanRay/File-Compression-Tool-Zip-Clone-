@@ -166,7 +166,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 ***************************************************************************/
 
 // input: 
-//           root - 
+//           root - pointer to top of Huffman tree
 //    currentCode - 
 //      codeTable - 
 //
