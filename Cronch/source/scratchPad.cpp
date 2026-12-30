@@ -176,7 +176,6 @@ void nodeIDsetter(treeNode* currentNode ,uint32_t nodeID ,bool firstNode ){
     currentNode->nodeDepth = nodeDepth;
 
     if(currentNode->left != nullptr){
-        nodeIDsetter(currentNode->left, nodeID << 1,(nodeDepth + 1) ,false);
 
 /***************************************************************************
 *
