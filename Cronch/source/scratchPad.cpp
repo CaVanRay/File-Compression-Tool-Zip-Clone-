@@ -165,6 +165,12 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 *      
 ***************************************************************************/
 
+/***************************************************************************
+*
+*      create file for saving compiled data
+*      
+***************************************************************************/
+
 // input: file name to save as
 // output: returns the output stream
 
