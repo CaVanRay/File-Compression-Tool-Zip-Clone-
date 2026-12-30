@@ -170,9 +170,9 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 //    currentCode - Temporary vector that tracks the bits as we traverse the tree
 //      codeTable - The final lookup table where each byte's completed Huffman code is stored
 //
-// output: a list of ID's associated with each node
+// output: the variables will be passed 
 
-buildIDTable(){
+void buildIDTable(){
     
 }
 
