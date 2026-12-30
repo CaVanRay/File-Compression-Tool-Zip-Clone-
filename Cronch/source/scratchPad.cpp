@@ -167,7 +167,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 
 // input: 
 //           root - pointer to top of Huffman tree
-//    currentCode - 
+//    currentCode - Temporary vector that tracks the bits as we traverse the tree
 //      codeTable - 
 //
 // output: a list of ID's associated with each node
