@@ -165,8 +165,6 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 *      
 ***************************************************************************/
 
-// input: starts from the combined total node 
-
 /***************************************************************************
 *
 *      create file for saving compiled data
