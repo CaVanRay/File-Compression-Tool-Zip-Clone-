@@ -169,7 +169,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 // input: starts from the combined total node 
 // output: void output, all IDs will be set on the nodes themselves
 
-void nodeIDsetter(treeNode* currentNode,uint32_t nodeID, uint8_t nodeDepth ,bool firstNode){
+void nodeIDsetter(treeNode* currentNode ,uint32_t nodeID ,bool firstNode ){
 
     if(!firstNode)
     currentNode->nodeID = nodeID;
