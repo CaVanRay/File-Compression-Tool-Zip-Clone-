@@ -175,7 +175,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 /*
 NOTE for function call:
 
-    both currentCode
+    both currentCode & codeTable
 
 */
 
