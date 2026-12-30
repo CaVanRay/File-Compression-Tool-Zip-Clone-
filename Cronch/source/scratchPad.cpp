@@ -165,7 +165,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 *      
 ***************************************************************************/
 
-// input:
+// input: 
 // output:
 
 buildIDTable(){
