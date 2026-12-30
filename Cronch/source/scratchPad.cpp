@@ -161,7 +161,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 
 /***************************************************************************
 *
-*     build node ID table
+*     build node ID code table
 *      
 ***************************************************************************/
 
