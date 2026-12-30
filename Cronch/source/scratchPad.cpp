@@ -172,7 +172,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 //
 // output: the variables will be passed 
 
-void buildIDTable(treeNode* root, std::vector<bool> currentCode){
+void buildIDTable(treeNode* root, std::vector<bool>& currentCode){
     
 }
 
