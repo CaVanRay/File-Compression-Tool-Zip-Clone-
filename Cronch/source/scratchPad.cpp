@@ -198,9 +198,11 @@ void buildCodeTable(treeNode* root, std::vector<bool>& currentCode, std::array<s
         2. What each variable does
             Root: The node you're currently examining. 
                   Initially, this is the top of the tree.
-            currentCode: Your temporary record of the 
-                  path you've taken.
-            codeTable:
+                  
+            currentCode: Your temporary record of the path you've taken.
+            
+            codeTable: Your permanent record of the completed codes.
+            
         3.
         4.
         5.
