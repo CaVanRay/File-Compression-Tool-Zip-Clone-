@@ -196,7 +196,7 @@ void buildCodeTable(treeNode* root, std::vector<bool>& currentCode, std::array<s
             whole tree
             
         2. What each variable does
-            Root:
+            Root: 
         3.
         4.
         5.
