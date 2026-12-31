@@ -188,6 +188,8 @@ void buildCodeTable(treeNode* root, std::vector<bool>& currentCode, std::array<s
 
     /*
     TEMP NOTES - Will remove later
+
+        1.
     
     */
     
