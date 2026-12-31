@@ -191,7 +191,7 @@ void buildCodeTable(treeNode* root, std::vector<bool>& currentCode, std::array<s
 
         1. understand how table will work
             traversing tree from top to each node, record the paths taken
-            Left = 0 (false), 
+            Left = 0 (false), Right = 1 (true)
         2.
         3.
         4.
