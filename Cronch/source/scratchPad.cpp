@@ -184,7 +184,7 @@ buildCodeTable(root, currentCode, codeTable);
 
 */
 
-void buildCodeTable(treeNode* root, std::vector<bool>& currentCode, std::array<std::vector<bool>, 256>& codeTable){
+void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::array<std::vector<bool>, 256>& codeTable){
 
     /*
     TEMP NOTES - Will remove later - steps for building a ID code table
