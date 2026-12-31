@@ -186,7 +186,7 @@ buildCodeTable(root, currentCode, codeTable);
 
 void buildCodeTable(treeNode* root, std::vector<bool>& currentCode, std::array<std::vector<bool>, 256>& codeTable){
 
-    /**/
+    /*TEMP NOTES*/
     
 }
 
