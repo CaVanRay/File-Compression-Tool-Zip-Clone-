@@ -189,12 +189,13 @@ void buildCodeTable(treeNode* root, std::vector<bool>& currentCode, std::array<s
     /*
     TEMP NOTES - Will remove later - steps for building a ID code table
 
-        1. understand how table will work
+        1. Understand how table will work
             traversing tree from top to each node, record the paths taken
             Left = 0 (false), Right = 1 (true)
             The job of buildCodeTable() is to record the paths for the 
             whole tree
-        2.
+            
+        2. What each variable does
         3.
         4.
         5.
