@@ -189,7 +189,7 @@ void buildCodeTable(treeNode* root, std::vector<bool>& currentCode, std::array<s
     /*
     TEMP NOTES - Will remove later - steps for building a ID code table
 
-        1.
+        1. understand how table will work
         2.
         3.
         4.
