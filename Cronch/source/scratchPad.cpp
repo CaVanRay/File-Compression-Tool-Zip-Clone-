@@ -166,7 +166,7 @@ treeNode* treeBuilder(const std::array<size_t, 256>& frequencyMap){
 ***************************************************************************/
 
 // input: 
-//           root - pointer to top of Huffman tree
+//           currentNode - pointer to *initially* the top of Huffman tree
 //    currentCode - Temporary vector that tracks the bits as we traverse the tree
 //      codeTable - The final lookup table where each byte's completed Huffman code is stored
 //
@@ -180,7 +180,7 @@ both currentCode & codeTable will need to be initialized right before use
 std::array<std::vector<bool>, 256> codeTable;
 std::vector<bool> currentCode;
 
-buildCodeTable(root, currentCode, codeTable);
+buildCodeTable(currentNode, currentCode, codeTable);
 
 */
 
