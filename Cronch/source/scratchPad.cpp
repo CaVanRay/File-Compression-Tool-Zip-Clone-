@@ -200,6 +200,7 @@ void buildCodeTable(treeNode* root, std::vector<bool>& currentCode, std::array<s
                   Initially, this is the top of the tree.
             currentCode: Your temporary record of the 
                   path you've taken.
+            codeTable:
         3.
         4.
         5.
