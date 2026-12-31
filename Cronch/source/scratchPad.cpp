@@ -193,6 +193,7 @@ void buildCodeTable(treeNode* root, std::vector<bool>& currentCode, std::array<s
         2.
         3.
         4.
+        5.
     
     */
     
