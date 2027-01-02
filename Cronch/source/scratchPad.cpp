@@ -203,7 +203,9 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
             
             - codeTable: Your permanent record of the completed codes.
 
-            one important detail:
+            one important detail: as  recurse, the node parameter should 
+            represent the current node, not always the original root. You 
+            can keep the name root, but currentNode would be clearer.
             
         3.
         4.
