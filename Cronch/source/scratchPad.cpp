@@ -207,7 +207,8 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
             parameter should represent the current node, not always 
             the original root.
             
-        3. How the recursion works
+        3. How the recursion works broken into four operations.
+        
         4.
         5.
     
