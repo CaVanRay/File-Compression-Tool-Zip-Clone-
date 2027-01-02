@@ -202,6 +202,8 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
             - currentCode: Your temporary record of the path you've taken.
             
             - codeTable: Your permanent record of the completed codes.
+
+            one important detail:
             
         3.
         4.
