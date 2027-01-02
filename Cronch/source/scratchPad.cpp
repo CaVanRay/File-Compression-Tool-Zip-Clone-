@@ -224,6 +224,8 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
 
                 Once we've reached a leaf, the assignment concept is simply:
 
+                codeTable[index] = currentCode;
+
             C:
 
             D:
