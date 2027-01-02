@@ -218,6 +218,8 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
 
                 std::to_integer<size_t>(currentNode->ogNumber)
 
+                That gives us the index.
+                
             B:
 
             C:
