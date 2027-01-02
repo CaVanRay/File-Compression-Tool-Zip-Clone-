@@ -211,6 +211,11 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
         
             A: Check whether the current node is a leaf.
 
+                we already have an isLeaf variable in the treeNode structure.
+                If it is a leaf, we've reached an original byte, meaning the 
+                path we've collected is its Huffman code.
+                we can use the byte value to find its position in the table:
+
             B:
 
             C:
