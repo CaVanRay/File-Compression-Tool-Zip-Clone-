@@ -209,7 +209,7 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
             
         3. How the recursion works broken into four operations.
         
-            A: Check whether the current node is a leaf.
+            A: Check whether the current node is a leaf
 
                 we already have an isLeaf variable in the treeNode structure.
                 If it is a leaf, we've reached an original byte, meaning the 
@@ -228,7 +228,7 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
 
                 This copies the completed path into the appropriate table entry.
 
-            C:
+            C: Travel left and right
 
             D:
             
