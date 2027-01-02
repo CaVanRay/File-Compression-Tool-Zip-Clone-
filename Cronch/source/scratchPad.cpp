@@ -222,6 +222,8 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
                 
             B: Save the code
 
+                Once we've reached a leaf, the assignment concept is simply:
+
             C:
 
             D:
