@@ -226,6 +226,8 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
 
                 codeTable[index] = currentCode;
 
+                This copies the completed path into the appropriate table entry.
+
             C:
 
             D:
