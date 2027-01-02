@@ -209,6 +209,8 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
             
         3. How the recursion works broken into four operations.
         
+            A:
+        
         4.
         5.
     
