@@ -216,6 +216,8 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
                 path we've collected is its Huffman code.
                 we can use the byte value to find its position in the table:
 
+                std::to_integer<size_t>(currentNode->ogNumber)
+
             B:
 
             C:
