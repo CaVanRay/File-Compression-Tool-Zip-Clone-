@@ -230,6 +230,8 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
 
             C: Travel left and right
 
+                For the left child, append a zero:
+                
             D:
             
         4.
