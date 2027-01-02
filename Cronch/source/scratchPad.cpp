@@ -220,7 +220,7 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
 
                 That gives us the index.
                 
-            B:
+            B: Save the code
 
             C:
 
