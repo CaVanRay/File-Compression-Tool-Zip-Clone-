@@ -205,7 +205,7 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
 
             one important detail: as the function recurses, the node 
             parameter should represent the current node, not always 
-            the original root. You can keep the name root, but currentNode would be clearer.
+            the original root.
             
         3.
         4.
