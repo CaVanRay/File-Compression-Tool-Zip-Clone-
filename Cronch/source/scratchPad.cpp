@@ -209,7 +209,7 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
             
         3. How the recursion works broken into four operations.
         
-            A:
+            A: Check whether the current node is a leaf.
 
             B:
 
