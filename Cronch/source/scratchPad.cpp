@@ -237,6 +237,8 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
                 Then recursively explore the left child.
 
                 For the right child, append a one:
+
+                currentCode.push_back(true);
                 
             D:
             
