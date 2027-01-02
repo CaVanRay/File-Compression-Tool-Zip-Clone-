@@ -214,6 +214,9 @@ void buildCodeTable(treeNode* currentNode, std::vector<bool>& currentCode, std::
             B:
 
             C:
+
+            D:
+            
         4.
         5.
     
